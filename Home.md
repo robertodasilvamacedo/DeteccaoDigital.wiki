@@ -9,4 +9,8 @@ Image 2
 ![Image 2](https://github.com/robertodasilvamacedo/DeteccaoDigital/blob/master/ConsoleApplicationAppTest/Images/image2.PNG)
 
 
+P.S: Source of the fingerprint image
+https://theswaddle.com/why-do-we-have-fingerprints/
+
+
 
