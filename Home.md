@@ -1,3 +1,12 @@
 Welcome to the DeteccaoDigital wiki!
 
-Instruções serão redigidas aqui.
+This project aims to get a image as an input (image 1), detect and crop a single fingerprint.
+
+Image 1
+![Image 1](https://github.com/robertodasilvamacedo/DeteccaoDigital/blob/master/ConsoleApplicationAppTest/Images/image1.PNG)
+
+Image 2
+![Image 2](https://github.com/robertodasilvamacedo/DeteccaoDigital/blob/master/ConsoleApplicationAppTest/Images/image2.PNG)
+
+
+
